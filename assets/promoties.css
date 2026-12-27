@@ -1,0 +1,44 @@
+.ip-promotion{--ip-bg:#f6eee4;--ip-ink:#253421;--ip-line:#ad9c84;--ip-button:#243e28;background:var(--ip-bg);color:var(--ip-ink);font:inherit}
+.ip-promotion.ip-christmas{--ip-bg:#102b22;--ip-ink:#fff5e2;--ip-line:#8d8061;--ip-button:#edd29b}
+.ip-opening,.ip-details,.ip-bottom{width:min(calc(100% - 44px),1120px);margin-inline:auto}
+.ip-opening{display:grid;grid-template-columns:1fr 1.18fr;gap:clamp(24px,6vw,84px);align-items:center;padding-block:clamp(40px,7vw,100px)}
+.ip-copy-right .ip-visual{grid-column:1;grid-row:1}.ip-copy-right .ip-copy{grid-column:2;grid-row:1}
+.ip-promotion .ip-kicker{font-weight:700;letter-spacing:.07em;text-transform:uppercase;font-size:.88rem;margin:0}
+.ip-promotion .ip-copy h1{color:inherit;font-size:clamp(36px,6vw,76px);line-height:1.02;letter-spacing:-.05em;max-width:16ch;margin:12px 0 22px;text-wrap:balance}
+.ip-copy>p{max-width:46ch;margin:0 0 24px;font-size:clamp(17px,1.8vw,20px)}
+.ip-copy small{display:block;margin-top:8px;font-size:.87rem}
+.ip-promotion .ip-download{display:inline-block;background:var(--ip-button);color:#fff;padding:12px 20px;border-radius:8px;font-weight:700;text-decoration:none}
+.ip-promotion .ip-download:hover{text-decoration:underline}
+.ip-christmas .ip-download{color:#102b22}
+.ip-visual{min-width:0;margin:0}
+.ip-illustration{display:grid;justify-items:center;align-content:center;min-height:290px;background:#eed4c8;border:1px solid var(--ip-line);border-radius:46% 46% 12px 12px;padding:35px 20px 24px}
+.ip-illustration img{width:min(100%,330px);height:auto}.ip-illustration figcaption{font-size:clamp(20px,3vw,32px);font-weight:700;margin-top:10px}
+.ip-copy-left .ip-opening{grid-template-columns:1.04fr 1fr}
+.ip-custom-visual img{display:block;width:100%;height:auto;border-radius:12px}
+.ip-bauble{display:grid;place-items:center;min-height:285px;background:radial-gradient(ellipse,#4c5136,transparent 71%)}
+.ip-bauble span{width:min(240px,72%);aspect-ratio:1;display:grid;place-items:center;position:relative;border-radius:50%;background:radial-gradient(circle at 34% 26%,#fff7dd,#dfbb72 29%,#705c39 76%);color:#2e3120;font-size:clamp(24px,6vw,58px);letter-spacing:.06em;box-shadow:0 0 58px #efce854a}
+.ip-bauble span:before{content:"";position:absolute;top:-12px;width:28px;height:18px;border-radius:4px;background:#d7b87d}
+.ip-bauble span:after{content:"";position:absolute;bottom:calc(100% + 10px);height:34px;border-left:1px solid #d7b87d}
+.ip-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;border-top:1px solid var(--ip-line);padding-block:26px 36px}
+.ip-promotion .ip-details h2{color:inherit;margin:0 0 6px;font-size:1.07rem;letter-spacing:0}.ip-details p{margin:0}
+.ip-bottom{border-top:1px solid var(--ip-line);padding-block:14px 20px}
+.ip-promotion .ip-bottom a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.ip-promotion .ip-trial{border-top:0;text-align:center;padding-block:4px 26px;font-weight:700}
+.ip-promotion a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:680px){
+  .ip-opening,.ip-copy-left .ip-opening,.ip-details{grid-template-columns:1fr}
+  .ip-copy-right .ip-copy,.ip-copy-right .ip-visual{grid-area:auto}
+  .ip-illustration,.ip-bauble{min-height:225px}
+}
+.ip-design-frame{margin:0;font:14px/1.5 system-ui,sans-serif}
+.ip-design-frame .ip-opening{width:calc(100% - 24px);grid-template-columns:1fr 1fr;gap:12px;padding-block:22px}
+.ip-design-frame .ip-copy-right .ip-visual{grid-column:1;grid-row:1}
+.ip-design-frame .ip-copy-right .ip-copy{grid-column:2;grid-row:1}
+.ip-design-frame .ip-copy h1{font-size:clamp(16px,5vw,25px);margin:7px 0}
+.ip-design-frame .ip-copy p,.ip-design-frame .ip-copy small,.ip-design-frame .ip-download{font-size:10px}
+.ip-design-frame .ip-download{padding:5px 8px;pointer-events:none}
+.ip-design-frame .ip-bauble,.ip-design-frame .ip-illustration{min-height:100px;padding:8px}
+.ip-design-frame .ip-bauble span:after{height:12px}
+.ip-design-frame .ip-details,.ip-design-frame .ip-bottom{width:calc(100% - 24px);font-size:10px;padding-block:8px;pointer-events:none}
+.ip-design-frame .ip-details{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.ip-design-frame .ip-details h2{font-size:11px}
